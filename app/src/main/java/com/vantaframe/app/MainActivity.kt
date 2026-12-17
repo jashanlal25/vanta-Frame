@@ -1,12 +1,8 @@
 package com.vantaframe.app
 
-import android.app.Activity
-import android.content.ContentValues
 import android.net.Uri
 import android.os.Bundle
 import android.os.Environment
-import android.provider.MediaStore
-import android.view.Gravity
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.LinearLayout
@@ -14,7 +10,7 @@ import android.widget.TextView
 import android.widget.VideoView
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
+import androidx.activity.ComponentActivity
 import androidx.core.view.setPadding
 import androidx.media3.common.MediaItem
 import androidx.media3.transformer.Composition
@@ -24,7 +20,7 @@ import androidx.media3.transformer.ExportResult
 import androidx.media3.transformer.Transformer
 import java.io.File
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : ComponentActivity() {
     private lateinit var preview: VideoView
     private lateinit var status: TextView
     private var selectedVideo: Uri? = null
